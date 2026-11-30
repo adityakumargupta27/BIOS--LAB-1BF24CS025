@@ -1,20 +1,20 @@
-1. Genetic Algorithm for Optimization:
-  paper link: https://ieeexplore.ieee.org/document/11428185
+1. Genetic Algorithm for Optimization (VRPTW):
+   Paper link: https://ieeexplore.ieee.org/document/10459172
 
-2. Particle Swarm Optimization:
-  paper link: https://ieeexplore.ieee.org/document/11026155
+2. Particle Swarm Optimization (Economic Load Dispatch):
+   Paper link: https://ieeexplore.ieee.org/document/10739259
 
-3. Ant colony Optimization:
-  paper link: https://ieeexplore.ieee.org/document/10101431
+3. Ant Colony Optimization (Shortest Path):
+   Paper link: https://ieeexplore.ieee.org/document/10927756
 
-4. Cuckoo Search Algorithm:
-  paper link: https://www.arpnjournals.com/jeas/research_papers/rp_2014/jeas_1214_1382.pdf
+4. Cuckoo Search Algorithm (Levy Flight Optimization):
+   Paper link: https://ieeexplore.ieee.org/document/10558605
 
-5. Grey Wolf Optimization:
-  paper link: https://ieeexplore.ieee.org/document/9362851
+5. Grey Wolf Optimization (Wireless Sensor Networks):
+   Paper link: https://doi.org/10.1002/dac.70228
 
-6. Parallel Cellular Optimization:
-  paper link: https://ieeexplore.ieee.org/document/8040950
+6. Image Segmentation using Genetic Algorithm:
+   Paper link: https://www.nature.com/articles/s41598-024-73335-6
 
-7. Gene Expression Algorithm:
-  paper link: https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=1037&context=elektrik
+7. Genetic Algorithm for Feature Selection and Stock Market Prediction:
+   Paper link: https://doi.org/10.3390/e26030177
